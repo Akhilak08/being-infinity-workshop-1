@@ -33,7 +33,7 @@ app.get("/api/users", function(req, res){
     return res.status(200).json(users);
 });
 
-app.get("api/users/:id", function(req, res){
+app.get("/api/users/:id", function(req, res){
     var id=Number(req.params.id);
     var index=findIndex(id);
     if(index===-1){
